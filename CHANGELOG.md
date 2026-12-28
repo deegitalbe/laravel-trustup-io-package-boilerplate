@@ -1,5 +1,11 @@
 # @deegital/laravel-trustup-io-package-boilerplate
 
+## 1.0.1
+
+### Patch Changes
+
+- 5369158: Published through npm trusted publishing (GitHub Actions OIDC), no npm token.
+
 ## 1.0.0
 
 ### Major Changes
