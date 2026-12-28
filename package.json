@@ -31,7 +31,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/deegital/laravel-trustup-io-package-boilerplate.git"
+    "url": "git+https://github.com/deegitalbe/laravel-trustup-io-package-boilerplate.git"
   },
   "author": "Henrotay Mathieu <mathieu.henrotay@gmail.com>",
   "license": "MIT",
